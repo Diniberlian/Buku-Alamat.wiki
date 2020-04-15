@@ -32,6 +32,10 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![10](https://user-images.githubusercontent.com/62317647/79326692-7d4aad00-7f3d-11ea-948f-fece16faa21f.PNG)
 
 11.Setelah itu tambahkan css baru pada app.component.css, css yang ditambahkan yaitu container yang nantinya akan digunakan untuk mengatur ukuran card.
+![11](https://user-images.githubusercontent.com/62317647/79327104-18438700-7f3e-11ea-8ba4-5227de8d7e65.PNG)
+
+12.Selanjutnya kita akan membuat list menu, list menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. List menu yang akan kita buat adalah DETAIL, EDIT, dan DELETE. Pertama kita import komponen yang diperlukan pada app.module.ts.
+
 
 
 
