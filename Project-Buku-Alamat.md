@@ -61,9 +61,17 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 20.Kemudian masuk ke dalam file app.compnent.html dan tambahkan “detailAlamat()” pada menu Detail,bertujuan Ketika mengklik Detail maka system akan memanggil data yang terdapat pada detail-alamat.component.html. Lalu kita lanjutkan dengan membuat dialog konfirmasi hapus data.
 ![20](https://user-images.githubusercontent.com/62317647/79329752-8c802980-7f42-11ea-9163-49588de0fdb7.PNG)
 
-21.Pertama membuat komponen dialog-konfirmasi menggunakan perintah “ng g c dialog-konfirmasi”. Perintah ini adalah shortcut untuk membuat komponen baru pada angular. Tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html. Nantinya kode tersebut akan muncul sebagai pop up Ketika kita hendak menghapus sebuah data.
+21.Membuat komponen dialog-konfirmasi menggunakan perintah “ng g c dialog-konfirmasi”. Perintah ini adalah shortcut untuk membuat komponen baru pada angular. Kemudian tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html. Nantinya kode tersebut akan muncul sebagai pop up Ketika kita hendak menghapus sebuah data.
 ![21](https://user-images.githubusercontent.com/62317647/79329979-e8e34900-7f42-11ea-8f2d-b4e2b00641b0.PNG)
-!
+
+22.Masukkan kode “import { HttpClient } from '@angular/common/http';” pada api.sercvice.ts
+
+
+22.Langkah selanjutnya adalah  membuat API menggunakan Codeigniter. Selanjutnya menginstal Codeigniter dan gunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Sebelum itu kita download file dari repositori github https://github.com/faridsurya/restapi_codeigniter3, lalu pindahkan ke dalam folder htdocs pada XAMPP dan ubah Namanya menjadi rest-api. Jika semua bahan sudah siap kita lanjutkan pengerjaanya, Pertama mengatur koneksi HTTP Angular, kita perlu untuk memasang modul HTTP pada app.module.ts.
+![22](https://user-images.githubusercontent.com/62317647/79330574-f5b46c80-7f43-11ea-8731-31203c9e011d.PNG)
+
+23.Kemudian membuat api.service.ts dengan perintah “ng g service api” pada cmd/terminal, perintah tersebut akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts
+![23](https://user-images.githubusercontent.com/62317647/79330729-3ad89e80-7f44-11ea-9ad6-44bf196e9433.PNG)
 
 
 
