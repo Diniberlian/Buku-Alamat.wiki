@@ -10,8 +10,9 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 3.kemudian kita buka project buku-alamat dengan menggunakan reading code, disini saya menggunakan Sublime Text gambar dibawah adalah project yang akan kita buat dengan template bawaan Angular.
 ![angular](https://user-images.githubusercontent.com/62317647/79322459-10341900-7f37-11ea-9d4c-0f63b7273a6b.png)
 
-4.lalu pasang template, material template bisa dapatkan pada link berikut http://material.angular.io. kemudian masuk kedalam cmd/buku-alamat, pastikan sudah sudah mengarah pada folder project Angular yang sebelumnya yang sudah dibuat. Jika server sebelumnya masih berjalan, tekan Ctrl + C untuk menghentikan server Angular yang berjalan.
+4.lalu pasang template, material template bisa dapatkan pada link berikut http://material.angular.io. kemudian masuk kedalam cmd/buku-alamat, pastikan sudah sudah mengarah pada folder project Angular yang sebelumnya yang sudah dibuat. Jika server sebelumnya masih berjalan, tekan Ctrl + C untuk menghentikan server Angular yang berjalan, tunggu prosesnya sampai selesai.
 ![4](https://user-images.githubusercontent.com/62317647/79323712-c3e9d880-7f38-11ea-8955-c4ab43ab2e61.PNG)
 
-5.
+5.Kemudian terapkan template tersebut kedalam project yang yang dibuat, dengan mengimport komponen material kedalam module app.module.ts.
+
 
