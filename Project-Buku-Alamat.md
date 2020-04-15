@@ -47,6 +47,10 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![15](https://user-images.githubusercontent.com/62317647/79328484-4fb33300-7f40-11ea-86d6-d70e95200776.PNG)
 
 16.Setelah itu kita masuk ke dalam tambah-alamat/tambah-alamat.component.html dan masukkan kode HTML yang ada, nantinya kode HTML itu akan keluar Ketika kita hendak menambahkan alamat baru.
+![16](https://user-images.githubusercontent.com/62317647/79328695-afa9d980-7f40-11ea-9275-36a0fc47fa4b.PNG)
+
+17.Kemudian menambahkan perintah untuk kenampilkan dialog tersebut dengan menambahkan beberapa kode ke dalam app.component.ts, perintah tersebut akan memanggil halaman TambahAlamatComponent.
+![17](https://user-images.githubusercontent.com/62317647/79328995-2d6de500-7f41-11ea-9643-b9b1d1e2c6ce.PNG)
 
 
 
