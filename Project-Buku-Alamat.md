@@ -23,6 +23,7 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![7](https://user-images.githubusercontent.com/62317647/79325465-6c993780-7f3b-11ea-87c6-31e5e5922a9f.PNG)
 
 8.Tambahkan button "Tambah Alamat" pada app.component.html didalam toolbar yang dibuat.
+![8](https://user-images.githubusercontent.com/62317647/79325849-14166a00-7f3c-11ea-88a6-c81648d49cd9.PNG)
 
 
 
