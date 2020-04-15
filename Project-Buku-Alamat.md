@@ -14,5 +14,8 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![4](https://user-images.githubusercontent.com/62317647/79323712-c3e9d880-7f38-11ea-8955-c4ab43ab2e61.PNG)
 
 5.Kemudian terapkan template tersebut kedalam project yang yang dibuat, dengan mengimport komponen material kedalam module app.module.ts.
+![5](https://user-images.githubusercontent.com/62317647/79324239-7fab0800-7f39-11ea-97f0-3a6d434eba35.PNG)
+
+6.kemudian kita jalankan web browser dan hasilnya seperti dibawah ini
 
 
