@@ -41,6 +41,10 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![13](https://user-images.githubusercontent.com/62317647/79327710-1ded9c80-7f3f-11ea-80c7-4607590dc9e4.PNG)
 
 14.Kemudian membuat dialog penambahan alamat, Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Hal pertama yang harus kita lakukan adalah menambahkan komponen MatDialog, MatFormField, dan MatInput pada app.module.ts.
+![14](https://user-images.githubusercontent.com/62317647/79328125-c13eb180-7f3f-11ea-8060-38797d8c1384.PNG)
+
+15.Kemudian kita akan menambahkan komponen baru untuk membuat desain dialog, caranya adalah masuk ke dalam cmd dan masukkan perintah ng generate component tambah-alamat,Selanjutnya menambahkan komponen baru pada atribut EntryComponents.
+
 
 
 
