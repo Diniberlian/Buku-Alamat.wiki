@@ -29,6 +29,10 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![9](https://user-images.githubusercontent.com/62317647/79326277-c8b08b80-7f3c-11ea-9945-d204d9df578a.PNG)
 
 10.Kemudian Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets, jika gambar tidak muncul tambahkan gambar terlebih dahulu pada folder assets atau menambahkan “/” dibagian depan “…assets/avatar.png" alt="...">
+![10](https://user-images.githubusercontent.com/62317647/79326692-7d4aad00-7f3d-11ea-948f-fece16faa21f.PNG)
+
+11.Setelah itu tambahkan css baru pada app.component.css, css yang ditambahkan yaitu container yang nantinya akan digunakan untuk mengatur ukuran card.
+
 
 
 
