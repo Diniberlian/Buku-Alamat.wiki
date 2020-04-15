@@ -20,6 +20,9 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![6](https://user-images.githubusercontent.com/62317647/79324973-99991a80-7f3a-11ea-91d1-ec94f12b46fc.PNG)
 
 7.Setelah itu kita akan membuat tampilan UI. Komponen yang digunakan adalah material desain. Pertama kita akan membuat toolbar, tambahkan css .spacer pada app.component.css.
+![7](https://user-images.githubusercontent.com/62317647/79325465-6c993780-7f3b-11ea-87c6-31e5e5922a9f.PNG)
+
+8.Tambahkan button "Tambah Alamat" pada app.component.html didalam toolbar yang dibuat.
 
 
 
