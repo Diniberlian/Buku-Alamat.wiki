@@ -44,6 +44,10 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![14](https://user-images.githubusercontent.com/62317647/79328125-c13eb180-7f3f-11ea-8060-38797d8c1384.PNG)
 
 15.Kemudian kita akan menambahkan komponen baru untuk membuat desain dialog, caranya adalah masuk ke dalam cmd dan masukkan perintah ng generate component tambah-alamat,Selanjutnya menambahkan komponen baru pada atribut EntryComponents.
+![15](https://user-images.githubusercontent.com/62317647/79328484-4fb33300-7f40-11ea-86d6-d70e95200776.PNG)
+
+16.Setelah itu kita masuk ke dalam tambah-alamat/tambah-alamat.component.html dan masukkan kode HTML yang ada, nantinya kode HTML itu akan keluar Ketika kita hendak menambahkan alamat baru.
+
 
 
 
