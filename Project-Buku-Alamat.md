@@ -38,7 +38,9 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![12](https://user-images.githubusercontent.com/62317647/79327479-b7687e80-7f3e-11ea-8118-464a1c4c4f43.PNG)
 
 13.Kemudian membuat button yang akan menampilkan list menu tersebut di dalam app.component.html
+![13](https://user-images.githubusercontent.com/62317647/79327710-1ded9c80-7f3f-11ea-80c7-4607590dc9e4.PNG)
 
+14.Kemudian membuat dialog penambahan alamat, Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Hal pertama yang harus kita lakukan adalah menambahkan komponen MatDialog, MatFormField, dan MatInput pada app.module.ts.
 
 
 
