@@ -52,6 +52,18 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 17.Kemudian menambahkan perintah untuk kenampilkan dialog tersebut dengan menambahkan beberapa kode ke dalam app.component.ts, perintah tersebut akan memanggil halaman TambahAlamatComponent.
 ![17](https://user-images.githubusercontent.com/62317647/79328995-2d6de500-7f41-11ea-9643-b9b1d1e2c6ce.PNG)
 
+18.Selanjutnya kita akan membuat komponen baru dengan nama detail-alamat, dengan memasukkan perintah ‘ng generate component detail-alamat’ pada cmd. Nantinya detail-alamat akan menampilkan detail dari data orang pada projek tersebut, lalu kemudian menambahkan kode HTML pada detail-alamat.component.ts, kode HTML inilah yang akan keluar nantinya Ketika kita klik detail.
+![18](https://user-images.githubusercontent.com/62317647/79329335-cf8dcd00-7f41-11ea-99b9-18cb92562b7b.PNG)
+
+19.lanjutkan dengan menambahkan komponen DetaiAlamatComponent pada EntryComponents dalam file app.module.ts dan jangan lupa tamabahkan komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+![19](https://user-images.githubusercontent.com/62317647/79329488-167bc280-7f42-11ea-848e-c218c6a1f833.PNG)
+
+20.Kemudian masuk ke dalam file app.compnent.html dan tambahkan “detailAlamat()” pada menu Detail,bertujuan Ketika mengklik Detail maka system akan memanggil data yang terdapat pada detail-alamat.component.html. Lalu kita lanjutkan dengan membuat dialog konfirmasi hapus data.
+![20](https://user-images.githubusercontent.com/62317647/79329752-8c802980-7f42-11ea-9163-49588de0fdb7.PNG)
+
+21.Pertama membuat komponen dialog-konfirmasi menggunakan perintah “ng g c dialog-konfirmasi”. Perintah ini adalah shortcut untuk membuat komponen baru pada angular. Tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html. Nantinya kode tersebut akan muncul sebagai pop up Ketika kita hendak menghapus sebuah data.
+![21](https://user-images.githubusercontent.com/62317647/79329979-e8e34900-7f42-11ea-8f2d-b4e2b00641b0.PNG)
+!
 
 
 
