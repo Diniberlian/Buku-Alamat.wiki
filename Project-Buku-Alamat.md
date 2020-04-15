@@ -35,6 +35,10 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![11](https://user-images.githubusercontent.com/62317647/79327104-18438700-7f3e-11ea-8ba4-5227de8d7e65.PNG)
 
 12.Selanjutnya kita akan membuat list menu, list menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. List menu yang akan kita buat adalah DETAIL, EDIT, dan DELETE. Pertama kita import komponen yang diperlukan pada app.module.ts.
+![12](https://user-images.githubusercontent.com/62317647/79327479-b7687e80-7f3e-11ea-8118-464a1c4c4f43.PNG)
+
+13.Kemudian membuat button yang akan menampilkan list menu tersebut di dalam app.component.html
+
 
 
 
