@@ -4,4 +4,5 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![Capture](https://user-images.githubusercontent.com/62317647/79320392-f80eca80-7f33-11ea-8b38-ca493539ed78.PNG) 
 
 2.Setelah pembuatan project selesai, kita masuk kedalam project tersebut dengan menggunakan perintah cd buku-alamat. Lalu kita hubungkan project tersebut dengan server masukkan perintah ng serve, tunggu sampai selesai dan buka browser, ketikkan localhost:4200
+![2](https://user-images.githubusercontent.com/62317647/79320954-cf3b0500-7f34-11ea-80d2-eee9d7e4a089.PNG)
 
