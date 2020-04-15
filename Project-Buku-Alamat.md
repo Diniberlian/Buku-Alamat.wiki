@@ -8,4 +8,5 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![3](https://user-images.githubusercontent.com/62317647/79320961-d2ce8c00-7f34-11ea-8ea5-924dcb3aa854.PNG)
 
 3.kemudian kita buka project buku-alamat dengan menggunakan reading code, disini saya menggunakan Sublime Text gambar dibawah adalah project yang akan kita buat dengan template bawaan Angular.
+![angular](https://user-images.githubusercontent.com/62317647/79322459-10341900-7f37-11ea-9d4c-0f63b7273a6b.png)
 
