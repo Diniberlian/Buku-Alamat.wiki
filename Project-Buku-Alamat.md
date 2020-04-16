@@ -7,7 +7,7 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 ![2](https://user-images.githubusercontent.com/62317647/79320954-cf3b0500-7f34-11ea-80d2-eee9d7e4a089.PNG)
 ![3](https://user-images.githubusercontent.com/62317647/79320961-d2ce8c00-7f34-11ea-8ea5-924dcb3aa854.PNG)
 
-3.kemudian kita buka project buku-alamat dengan menggunakan reading code, disini saya menggunakan Sublime Text gambar dibawah adalah project yang akan kita buat dengan template bawaan Angular.
+3.kemudian buka project buku-alamat dengan menggunakan reading code, disini saya menggunakan Sublime Text gambar dibawah adalah project yang akan kita buat dengan template bawaan Angular.
 ![angular](https://user-images.githubusercontent.com/62317647/79322459-10341900-7f37-11ea-9d4c-0f63b7273a6b.png)
 
 4.lalu pasang template, material template bisa dapatkan pada link berikut http://material.angular.io. kemudian masuk kedalam cmd/buku-alamat, pastikan sudah sudah mengarah pada folder project Angular yang sebelumnya yang sudah dibuat. Jika server sebelumnya masih berjalan, tekan Ctrl + C untuk menghentikan server Angular yang berjalan, tunggu prosesnya sampai selesai.
@@ -16,10 +16,10 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 5.Kemudian terapkan template tersebut kedalam project yang yang dibuat, dengan mengimport komponen material kedalam module app.module.ts.
 ![5](https://user-images.githubusercontent.com/62317647/79324239-7fab0800-7f39-11ea-97f0-3a6d434eba35.PNG)
 
-6.kemudian kita jalankan web browser dan hasilnya seperti dibawah ini.
+6.jalankan web browser dan hasilnya seperti dibawah ini.
 ![6](https://user-images.githubusercontent.com/62317647/79324973-99991a80-7f3a-11ea-91d1-ec94f12b46fc.PNG)
 
-7.Setelah itu kita akan membuat tampilan UI. Komponen yang digunakan adalah material desain. Pertama kita akan membuat toolbar, tambahkan css .spacer pada app.component.css.
+7.Setelah itu membuat tampilan UI. Komponen yang digunakan adalah material desain. Pertama kita akan membuat toolbar, tambahkan css .spacer pada app.component.css.
 ![7](https://user-images.githubusercontent.com/62317647/79325465-6c993780-7f3b-11ea-87c6-31e5e5922a9f.PNG)
 
 8.Tambahkan button "Tambah Alamat" pada app.component.html didalam toolbar yang dibuat.
@@ -34,7 +34,7 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 11.Setelah itu tambahkan css baru pada app.component.css, css yang ditambahkan yaitu container yang nantinya akan digunakan untuk mengatur ukuran card.
 ![11](https://user-images.githubusercontent.com/62317647/79327104-18438700-7f3e-11ea-8ba4-5227de8d7e65.PNG)
 
-12.Selanjutnya kita akan membuat list menu, list menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. List menu yang akan kita buat adalah DETAIL, EDIT, dan DELETE. Pertama kita import komponen yang diperlukan pada app.module.ts.
+12.Selanjutnya membuat list menu, list menu merupakan komponen material desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. List menu yang akan kita buat adalah DETAIL, EDIT, dan DELETE. Pertama kita import komponen yang diperlukan pada app.module.ts.
 ![12](https://user-images.githubusercontent.com/62317647/79327479-b7687e80-7f3e-11ea-8118-464a1c4c4f43.PNG)
 
 13.Kemudian membuat button yang akan menampilkan list menu tersebut di dalam app.component.html
@@ -52,7 +52,7 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 17.Kemudian menambahkan perintah untuk kenampilkan dialog tersebut dengan menambahkan beberapa kode ke dalam app.component.ts, perintah tersebut akan memanggil halaman TambahAlamatComponent.
 ![17](https://user-images.githubusercontent.com/62317647/79328995-2d6de500-7f41-11ea-9643-b9b1d1e2c6ce.PNG)
 
-18.Selanjutnya kita akan membuat komponen baru dengan nama detail-alamat, dengan memasukkan perintah ‘ng generate component detail-alamat’ pada cmd. Nantinya detail-alamat akan menampilkan detail dari data orang pada projek tersebut, lalu kemudian menambahkan kode HTML pada detail-alamat.component.ts, kode HTML inilah yang akan keluar nantinya Ketika kita klik detail.
+18.Selanjutnya membuat komponen baru dengan nama detail-alamat, dengan memasukkan perintah ‘ng generate component detail-alamat’ pada cmd. Nantinya detail-alamat akan menampilkan detail dari data orang pada projek tersebut, lalu kemudian menambahkan kode HTML pada detail-alamat.component.ts, kode HTML inilah yang akan keluar nantinya Ketika kita klik detail.
 ![18](https://user-images.githubusercontent.com/62317647/79329335-cf8dcd00-7f41-11ea-99b9-18cb92562b7b.PNG)
 
 19.lanjutkan dengan menambahkan komponen DetaiAlamatComponent pada EntryComponents dalam file app.module.ts dan jangan lupa tamabahkan komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
@@ -64,13 +64,22 @@ Kali ini saya akan membuat project baru dengan menggunakan template angular deng
 21.Membuat komponen dialog-konfirmasi menggunakan perintah “ng g c dialog-konfirmasi”. Perintah ini adalah shortcut untuk membuat komponen baru pada angular. Kemudian tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html. Nantinya kode tersebut akan muncul sebagai pop up Ketika kita hendak menghapus sebuah data.
 ![21](https://user-images.githubusercontent.com/62317647/79329979-e8e34900-7f42-11ea-8f2d-b4e2b00641b0.PNG)
 
-22.Langkah selanjutnya adalah  membuat API menggunakan Codeigniter. Selanjutnya menginstal Codeigniter dan gunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Sebelum itu kita download file dari repositori github https://github.com/faridsurya/restapi_codeigniter3, lalu pindahkan ke dalam folder htdocs pada XAMPP dan ubah Namanya menjadi rest-api. Jika semua bahan sudah siap kita lanjutkan pengerjaanya, Pertama mengatur koneksi HTTP Angular, kita perlu untuk memasang modul HTTP pada app.module.ts.
+22.Selanjutnya adalah  membuat API menggunakan Codeigniter. Menginstal Codeigniter dan gunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Sebelum itu kita download file dari repositori github https://github.com/faridsurya/restapi_codeigniter3, lalu pindahkan ke dalam folder htdocs pada XAMPP dan ubah Namanya menjadi rest-api.
 ![22](https://user-images.githubusercontent.com/62317647/79330574-f5b46c80-7f43-11ea-8731-31203c9e011d.PNG)
 
 23.Kemudian membuat api.service.ts dengan perintah “ng g service api” pada cmd/terminal, perintah tersebut akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts
 ![23](https://user-images.githubusercontent.com/62317647/79330729-3ad89e80-7f44-11ea-9ad6-44bf196e9433.PNG)
 
 24.Masukkan kode “import { HttpClient } from '@angular/common/http';” pada api.sercvice.ts
+![24](https://user-images.githubusercontent.com/62317647/79413283-b3397100-7fd1-11ea-9875-58f0a328c9ca.PNG)
+
+25.Kemudian kita coba jalankan aplikasi angular pada browser, lalu kita buka element aplikasi tersebut dengan cara Ctrl + R. Lalu kita lihat pada bagian Network. Untuk hasil dibawah masih salah yang mana harusnya hasil previewnya adalah ”OK".
+![25](https://user-images.githubusercontent.com/62317647/79413466-3064e600-7fd2-11ea-898e-a5aa3ce9f5cf.jpg)
+
+26.Selanjutnya kita akan menampilkan data yang bersumber dari server dan menampilkannya pada aplikasi angular. Pertama membuat Mysql database yang akan dibuat di aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin atau bisa juga dengan sqlyog,kemudian dalam phpMyAdmin/sqlyog buatlah database dengan nama buku_alamat, setelah itu buat tabel dengan nama alamat dan buat kolom sebanyak 8 buah. Lalu masukkan nama kolom yang terdiri dari (id, nama, hp, email, alamat, kota, propinsi,kodepos) lalu simpan.
+![26](https://user-images.githubusercontent.com/62317647/79413891-66569a00-7fd3-11ea-8a86-0b4492b39831.jpg)
+
+27.
 
 
 
