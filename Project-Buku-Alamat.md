@@ -79,10 +79,50 @@ Saya akan membuat project baru dengan menggunakan template angular dengan nama B
 26.Selanjutnya kita akan menampilkan data yang bersumber dari server dan menampilkannya pada aplikasi angular. Pertama membuat Mysql database yang akan dibuat di aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin atau bisa juga dengan sqlyog,kemudian dalam phpMyAdmin/sqlyog buatlah database dengan nama buku_alamat, setelah itu buat tabel dengan nama alamat dan buat kolom sebanyak 8 buah. Lalu masukkan nama kolom yang terdiri dari (id, nama, hp, email, alamat, kota, propinsi,kodepos) lalu simpan.
 ![26](https://user-images.githubusercontent.com/62317647/79413891-66569a00-7fd3-11ea-8a86-0b4492b39831.jpg)
 
-27.
+27.Tahap selanjutnya adalah kita akan menampilkan data yang tersedia pada API pada daftar alamat yang sudah kita buat sebelumnya di aplikasi Angular. Pertama, update file api.service.ts.
+![27](https://user-images.githubusercontent.com/62317647/79754595-fda84e00-8341-11ea-88a3-d56312e114a1.PNG)
 
+28.update  file app.component.ts
+![28](https://user-images.githubusercontent.com/62317647/79754757-3b0cdb80-8342-11ea-85a8-e26b1a75abbf.PNG)
 
+29.kemudian kita akan memanfaatkan desain UI dialog tambah data baru untuk menyimpan data ke database. Pertama, buka kembali file api.service.ts dan tambahkan kode yang ada.
+![29](https://user-images.githubusercontent.com/62317647/79755411-46143b80-8343-11ea-936b-7550b1959432.PNG)
 
+30.Kedua, buka file tambah-alamat.component.ts dam tambahkan kodenya
+![30](https://user-images.githubusercontent.com/62317647/79755531-7b208e00-8343-11ea-9d38-23edd4640a87.PNG)
+
+31.Ketiga, buka file tambah-alamat.component.html dan menyesuaikan kodenya.
+![31](https://user-images.githubusercontent.com/62317647/79755746-c9359180-8343-11ea-89fc-bf95af4d64e3.PNG)
+
+32.Keempat, tambahkan modul Form pada app.module.ts.
+![32](https://user-images.githubusercontent.com/62317647/79755940-19145880-8344-11ea-8e14-6f0b003fdc38.PNG)
+
+33.Selanjutnya list daftar alamat diperbarui, buka file app.component.ts dan masukkan kodenya.
+![33](https://user-images.githubusercontent.com/62317647/79756448-d43cf180-8344-11ea-836a-828414348de0.PNG)
+
+34.Selanjutnya kita akan menampilkan detail data yang tersimpan, dengan memodifikasi alamat mat-menu pada app.component.html
+![34](https://user-images.githubusercontent.com/62317647/79756689-3269d480-8345-11ea-8e34-496534d72eaa.PNG)
+
+35.Buka file app.component.ts dan sesuaikan kodenya
+![35](https://user-images.githubusercontent.com/62317647/79756834-6f35cb80-8345-11ea-9d8c-c3681b3d8de7.PNG)
+
+36.Lalu buka file detail-alamat.component.ts dan sesuaikan kodenya.
+ ![36](https://user-images.githubusercontent.com/62317647/79756991-a906d200-8345-11ea-9a42-49168cc5e900.PNG)
+
+37.buka file detail-alamat.component.html dan sesuaikan kodenya, nantinya detail alamat akan menampilkan data user.
+![37](https://user-images.githubusercontent.com/62317647/79757133-d8b5da00-8345-11ea-837c-777f62b8aaa3.PNG)
+
+38.selanjutnya kita akan membuat sebuah system dimana data Ketika diedit maka akan berubah,buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan item (editAlamat(item)).
+![38](https://user-images.githubusercontent.com/62317647/79757373-364a2680-8346-11ea-9053-3837ec3ff9fa.PNG)
+
+39. sesuaikan kode pada app.component.ts untuk fungsi menampilkan dialog formulir
+![39](https://user-images.githubusercontent.com/62317647/79757767-b6708c00-8346-11ea-9ae8-fe895b5a45ad.PNG)
+
+40.Langkah selanjutnya adalah menambahkan fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts dan sesuaikan kodenya
+![40](https://user-images.githubusercontent.com/62317647/79758062-1830f600-8347-11ea-8f93-31ecdb27491a.PNG)
+
+41.Dan inilah tampilan aplikasi Angular yang kita buat 
+![finish](https://user-images.githubusercontent.com/62317647/79758250-5c23fb00-8347-11ea-87ac-d16ea8b3c853.PNG)
 
 
 
